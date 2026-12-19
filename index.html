@@ -1,0 +1,1008 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>Casa Amorología</title>
+    <meta name="description" content="La casa de Amorología®: poemas, meditaciones y la escuela de Angie DeVine, tu Amoróloga®. Una cicatriz es una directriz." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Casa Amorología" />
+    <meta property="og:description" content="La casa de Amorología®: poemas, meditaciones y la escuela de Angie DeVine, tu Amoróloga®. Una cicatriz es una directriz." />
+    <meta property="og:image" content="assets/hero-templo.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Casa Amorología" />
+    <meta name="twitter:description" content="La casa de Amorología®: poemas, meditaciones y la escuela de Angie DeVine, tu Amoróloga®. Una cicatriz es una directriz." />
+    <meta name="twitter:image" content="assets/hero-templo.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --bg: #faf5ec;
+        --bg-soft: #f3ecdc;
+        --card: #fffdf8;
+        --ink: #2c1a3e;
+        --ink-soft: #5d4a72;
+        --purple: #3b1454;
+        --purple-deep: #2a0d3d;
+        --gold: #c9a227;
+        --gold-deep: #a9861d;
+        --line: #e3d5b8;
+        --nav-bg: rgba(250, 245, 236, 0.96);
+        --shadow: 0 10px 30px rgba(59, 20, 84, 0.10);
+        color-scheme: light dark;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #1c0b2c;
+          --bg-soft: #25113a;
+          --card: #2a1442;
+          --ink: #f4ead2;
+          --ink-soft: #cbb9dd;
+          --purple: #c9a227;
+          --purple-deep: #170722;
+          --gold: #d9b23c;
+          --gold-deep: #e8c95c;
+          --line: #4a2c66;
+          --nav-bg: rgba(28, 11, 44, 0.96);
+          --shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Jost", system-ui, sans-serif;
+        font-size: 17px;
+        line-height: 1.55;
+        padding-bottom: calc(86px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+      }
+      h1, h2, h3, .serif { font-family: "Cormorant Garamond", Georgia, serif; }
+      img { max-width: 100%; display: block; }
+      a { color: inherit; }
+      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2rem; }
+      section { scroll-margin-top: 92px; }
+
+      /* ---------- Encabezado fijo ---------- */
+      .topbar {
+        position: fixed; top: 0; left: 0; right: 0; z-index: 50;
+        background: var(--nav-bg);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid var(--line);
+      }
+      .topbar-in {
+        max-width: 1060px; margin: 0 auto;
+        display: flex; align-items: center; gap: 12px;
+        padding: 8px 16px;
+      }
+      .topbar img.mark {
+        width: 46px; height: 46px; object-fit: cover;
+        border-radius: 12px; border: 1px solid var(--gold);
+      }
+      .topbar .name {
+        font-family: "Cormorant Garamond", Georgia, serif;
+        font-size: 27px; font-weight: 700; letter-spacing: 0.14em;
+        color: var(--purple); line-height: 1;
+      }
+      @media (prefers-color-scheme: dark) { .topbar .name { color: var(--gold); } }
+      .topbar .tag {
+        font-size: 11.5px; letter-spacing: 0.08em; text-transform: uppercase;
+        color: var(--ink-soft); margin-top: 3px;
+      }
+      .topbar .enter {
+        margin-left: auto; flex: none;
+        font-weight: 600; font-size: 15px; text-decoration: none;
+        color: var(--gold-deep);
+        border: 1.5px solid var(--gold); border-radius: 999px;
+        padding: 9px 16px; min-height: 40px;
+        display: inline-flex; align-items: center;
+      }
+      @media (max-width: 480px) {
+        .topbar-in { gap: 9px; padding: 8px 12px; }
+        .topbar img.mark { width: 38px; height: 38px; border-radius: 10px; }
+        .topbar .name { font-size: 20px; letter-spacing: 0.1em; white-space: nowrap; }
+        .topbar .tag { display: none; }
+        .topbar .enter { padding: 8px 13px; font-size: 14px; }
+      }
+
+      .wrap { max-width: 1060px; margin: 0 auto; padding: 0 16px; }
+      main { padding-top: 78px; }
+
+      /* ---------- Portada ---------- */
+      .hero { max-width: 1440px; padding: 10px 6px 0; }
+      .hero figure {
+        margin: 0; border-radius: 24px; overflow: hidden; box-shadow: var(--shadow);
+        background: #ffffff; padding: 5px;
+      }
+      .hero figure img { width: 100%; height: auto; border-radius: 19px; }
+      .hero h1 {
+        text-align: center; font-size: clamp(30px, 6vw, 46px);
+        letter-spacing: 0.06em; font-weight: 700; color: var(--purple);
+        margin: 26px 8px 6px; line-height: 1.15;
+      }
+      @media (prefers-color-scheme: dark) { .hero h1 { color: var(--gold); } }
+      .hero .frase {
+        text-align: center; font-family: "Cormorant Garamond", Georgia, serif;
+        font-style: italic; font-size: clamp(20px, 4.4vw, 26px);
+        color: var(--ink-soft); margin: 4px 12px 0;
+      }
+      .hero .frase strong { color: var(--gold-deep); font-style: normal; }
+      .rule {
+        width: 64px; height: 2px; background: var(--gold);
+        margin: 20px auto; border: 0; border-radius: 2px;
+      }
+      .hero .cta-row { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin-bottom: 8px; }
+
+      /* ---------- Conoce a tu guía ---------- */
+      .guide-card {
+        margin-top: 22px; background: var(--card);
+        border: 1px solid var(--line); border-radius: 22px;
+        overflow: hidden; box-shadow: var(--shadow);
+      }
+      @media (min-width: 860px) {
+        .guide-card { display: grid; grid-template-columns: 44% 56%; }
+        .guide-card figure { height: 100%; }
+        .guide-card figure img { height: 100%; object-fit: cover; }
+      }
+      .guide-card figure { margin: 0; }
+      .guide-body { padding: 28px 26px 30px; }
+      .guide-body h3 { font-size: 32px; margin: 0 0 2px; font-weight: 700; line-height: 1.15; }
+      .guide-body .role { color: var(--gold-deep); font-weight: 600; margin: 0 0 16px; }
+      .guide-body .mission-q {
+        font-family: "Cormorant Garamond", Georgia, serif; font-style: italic;
+        font-size: 22px; line-height: 1.4; margin: 0 0 18px; color: var(--ink);
+      }
+      .guide-body p { color: var(--ink-soft); margin: 0 0 12px; }
+      .guide-body p strong { color: var(--ink); }
+      .guide-media { display: grid; gap: 18px; margin-top: 18px; }
+      @media (min-width: 860px) { .guide-media { grid-template-columns: 0.9fr 1.1fr; } }
+      .guide-video {
+        background: var(--card); border: 1px solid var(--line); border-radius: 20px;
+        overflow: hidden; box-shadow: var(--shadow);
+      }
+      .guide-video video { width: 100%; max-height: 520px; display: block; background: #170722; object-fit: contain; }
+      .guide-video .v-title { padding: 14px 20px 16px; }
+      .guide-video .v-title h4 { font-family: "Cormorant Garamond", Georgia, serif; font-size: 23px; font-weight: 600; margin: 0; }
+      .guide-video .v-title span { color: var(--gold-deep); font-size: 14.5px; font-weight: 500; }
+      .traj { display: grid; gap: 18px; }
+      .traj figure {
+        margin: 0; background: var(--card); border: 1px solid var(--line);
+        border-radius: 20px; overflow: hidden; box-shadow: var(--shadow);
+      }
+      .traj figure img { width: 100%; height: auto; }
+      .traj figcaption { padding: 12px 18px 14px; color: var(--ink-soft); font-size: 15.5px; }
+      .traj figcaption b { color: var(--ink); }
+      .guide-strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 18px; }
+      .guide-strip figure { margin: 0; border-radius: 18px; overflow: hidden; box-shadow: var(--shadow); }
+      .guide-strip img { width: 100%; height: 100%; object-fit: cover; aspect-ratio: 3 / 4; }
+
+      /* ---------- Franja hacia la escuela ---------- */
+      .cta-band {
+        margin-top: 26px; background: var(--purple); color: #f4ead2;
+        border-radius: 22px; padding: 28px 26px; box-shadow: var(--shadow);
+        text-align: center;
+      }
+      @media (prefers-color-scheme: dark) { .cta-band { background: var(--bg-soft); border: 1px solid var(--gold); } }
+      .cta-band h3 { font-size: 28px; margin: 0 0 6px; font-weight: 600; color: #f7ecd2; }
+      .cta-band p { margin: 0 auto 18px; color: #e6d9bd; max-width: 560px; }
+      .cta-band .row { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; }
+      .cta-band .btn-line { color: var(--gold); }
+
+      /* ---------- Niveles: etiquetas ---------- */
+      .lvl-tag {
+        align-self: flex-start; display: inline-block;
+        background: var(--gold); color: #2a0d3d;
+        font-size: 12.5px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase;
+        padding: 4px 12px; border-radius: 999px; margin-bottom: 12px;
+      }
+
+      /* ---------- Preguntas frecuentes ---------- */
+      .faq { margin-top: 40px; }
+      .faq h3 { font-size: clamp(26px, 5vw, 34px); font-weight: 600; margin: 0 0 14px; color: var(--purple); }
+      @media (prefers-color-scheme: dark) { .faq h3 { color: var(--ink); } }
+      .faq details {
+        background: var(--card); border: 1px solid var(--line); border-radius: 16px;
+        box-shadow: var(--shadow); margin-bottom: 12px; overflow: hidden;
+      }
+      .faq summary {
+        cursor: pointer; font-weight: 600; font-size: 17.5px;
+        padding: 16px 20px; display: flex; align-items: center; min-height: 52px;
+      }
+      .faq details p { margin: 0; padding: 0 20px 18px; color: var(--ink-soft); }
+      .faq details p a { color: var(--gold-deep); font-weight: 600; }
+
+      /* ---------- Vitalicia: beneficios ---------- */
+      .vitalicia .v-list {
+        list-style: none; margin: 20px auto 6px; padding: 0;
+        max-width: 760px; text-align: left;
+        display: grid; gap: 10px 26px;
+      }
+      @media (min-width: 700px) { .vitalicia .v-list { grid-template-columns: 1fr 1fr; } }
+      .vitalicia .v-list li { position: relative; padding-left: 26px; color: #e6d9bd; }
+      .vitalicia .v-list li::before {
+        content: ""; position: absolute; left: 2px; top: 9px;
+        width: 9px; height: 9px; border-radius: 50%; background: var(--gold);
+      }
+
+      .btn {
+        display: inline-flex; align-items: center; justify-content: center; gap: 9px;
+        font-family: "Jost", system-ui, sans-serif; font-weight: 600; font-size: 17px;
+        text-decoration: none; border-radius: 14px;
+        padding: 14px 26px; min-height: 52px; cursor: pointer;
+      }
+      .btn-solid { background: var(--purple); color: #f7ecd2; border: 1.5px solid var(--purple); }
+      @media (prefers-color-scheme: dark) {
+        .btn-solid { background: var(--gold); color: #2a0d3d; border-color: var(--gold); }
+      }
+      .btn-line { background: transparent; color: var(--purple); border: 1.5px solid var(--gold-deep); }
+      @media (prefers-color-scheme: dark) { .btn-line { color: var(--gold); } }
+      .btn-gold { background: var(--gold); color: #2a0d3d; border: 1.5px solid var(--gold); }
+      .btn-block { width: 100%; }
+
+      /* ---------- Secciones ---------- */
+      .sec-head { margin: 46px 0 6px; }
+      .sec-kicker {
+        font-size: 13px; font-weight: 600; letter-spacing: 0.22em;
+        text-transform: uppercase; color: var(--gold-deep); margin: 0 0 4px;
+      }
+      .sec-head h2 {
+        font-size: clamp(30px, 5.6vw, 42px); font-weight: 600;
+        margin: 0; line-height: 1.15; color: var(--purple);
+      }
+      @media (prefers-color-scheme: dark) { .sec-head h2 { color: var(--ink); } }
+      .sec-sub { color: var(--ink-soft); margin: 8px 0 0; max-width: 640px; }
+
+      /* ---------- Pasos ---------- */
+      .steps { display: grid; gap: 18px; margin-top: 22px; }
+      @media (min-width: 860px) { .steps { grid-template-columns: 1fr 1fr 1fr; } }
+      .step {
+        background: var(--card); border: 1px solid var(--line);
+        border-radius: 20px; padding: 24px 22px 22px; box-shadow: var(--shadow);
+        display: flex; flex-direction: column;
+      }
+      .pill {
+        align-self: flex-start;
+        background: var(--bg-soft); color: var(--gold-deep);
+        border: 1px solid var(--gold);
+        font-size: 13px; font-weight: 600; letter-spacing: 0.18em;
+        padding: 5px 14px; border-radius: 999px; margin-bottom: 14px;
+      }
+      .step h3 { font-size: 27px; font-weight: 600; margin: 0 0 8px; line-height: 1.2; }
+      .step p { margin: 0 0 20px; color: var(--ink-soft); flex: 1; }
+      .step p strong { color: var(--ink); }
+
+      /* ---------- Poema ---------- */
+      .poem-card {
+        margin-top: 22px; background: var(--card);
+        border: 1px solid var(--line); border-radius: 22px;
+        overflow: hidden; box-shadow: var(--shadow);
+      }
+      @media (min-width: 860px) {
+        .poem-card { display: grid; grid-template-columns: 42% 58%; }
+        .poem-card figure { height: 100%; }
+        .poem-card figure img { height: 100%; object-fit: cover; }
+      }
+      .poem-card figure { margin: 0; }
+      .poem-body { padding: 28px 26px 30px; }
+      .poem-body h3 { font-size: 30px; margin: 0 0 4px; font-weight: 600; }
+      .poem-body .byline { color: var(--gold-deep); font-weight: 500; margin: 0 0 18px; }
+      .poem-text p {
+        font-family: "Cormorant Garamond", Georgia, serif;
+        font-size: 20.5px; line-height: 1.5; margin: 0 0 14px;
+      }
+      .poem-close {
+        font-family: "Cormorant Garamond", Georgia, serif; font-style: italic;
+        font-size: 20px; color: var(--gold-deep); margin: 20px 0 0;
+      }
+
+      /* ---------- Videos de poemas ---------- */
+      .video-head { margin: 40px 0 4px; }
+      .video-head h3 { font-size: clamp(26px, 5vw, 34px); font-weight: 600; margin: 0; line-height: 1.2; color: var(--purple); }
+      @media (prefers-color-scheme: dark) { .video-head h3 { color: var(--ink); } }
+      .video-head p { color: var(--ink-soft); margin: 6px 0 0; max-width: 640px; }
+      .video-grid { display: grid; gap: 18px; margin-top: 20px; }
+      @media (min-width: 700px) { .video-grid { grid-template-columns: 1fr 1fr; } }
+      .video-card {
+        background: var(--card); border: 1px solid var(--line); border-radius: 20px;
+        overflow: hidden; box-shadow: var(--shadow);
+      }
+      .video-card video { width: 100%; height: auto; display: block; background: #170722; }
+      .video-card .v-title { padding: 16px 20px 18px; }
+      .video-card .v-title h4 {
+        font-family: "Cormorant Garamond", Georgia, serif;
+        font-size: 24px; font-weight: 600; margin: 0; line-height: 1.2;
+      }
+      .video-card .v-title span { color: var(--gold-deep); font-size: 14.5px; font-weight: 500; }
+
+      /* ---------- Meditaciones ---------- */
+      .med-grid { display: grid; gap: 18px; margin-top: 22px; }
+      @media (min-width: 860px) { .med-grid { grid-template-columns: 1.1fr 0.9fr; } }
+      .med-main {
+        background: var(--purple); color: #f4ead2; border-radius: 22px;
+        padding: 30px 28px; box-shadow: var(--shadow);
+      }
+      @media (prefers-color-scheme: dark) { .med-main { background: var(--bg-soft); border: 1px solid var(--gold); } }
+      .med-main h3 { font-size: 30px; margin: 0 0 10px; font-weight: 600; color: #f7ecd2; }
+      .med-main p { margin: 0 0 14px; color: #e6d9bd; }
+      .med-main .big { font-family: "Cormorant Garamond", Georgia, serif; font-size: 24px; color: var(--gold); }
+      .med-list {
+        background: var(--card); border: 1px solid var(--line); border-radius: 22px;
+        padding: 26px 26px 12px; box-shadow: var(--shadow);
+      }
+      .med-list h3 { font-size: 24px; margin: 0 0 12px; font-weight: 600; }
+      .med-list ul { list-style: none; margin: 0; padding: 0; }
+      .med-list li {
+        padding: 10px 0 10px 26px; position: relative;
+        border-bottom: 1px solid var(--line); font-size: 16.5px;
+      }
+      .med-list li:last-child { border-bottom: 0; }
+      .med-list li::before {
+        content: ""; position: absolute; left: 2px; top: 17px;
+        width: 9px; height: 9px; border-radius: 50%;
+        background: var(--gold);
+      }
+
+      /* ---------- Meditación de muestra ---------- */
+      .sample {
+        margin-top: 18px; background: var(--card);
+        border: 1px solid var(--gold); border-radius: 22px;
+        overflow: hidden; box-shadow: var(--shadow);
+      }
+      @media (min-width: 860px) {
+        .sample { display: grid; grid-template-columns: 36% 64%; }
+        .sample figure { height: 100%; }
+        .sample figure img { height: 100%; object-fit: cover; }
+      }
+      .sample figure { margin: 0; }
+      .sample-body { padding: 26px 26px 28px; }
+      .sample-body h3 { font-size: 29px; margin: 0 0 8px; font-weight: 600; line-height: 1.2; }
+      .sample-body p { color: var(--ink-soft); margin: 0 0 14px; }
+      .sample-body audio { width: 100%; margin: 4px 0 6px; }
+      .sample-body .sample-dur { color: var(--gold-deep); font-size: 14.5px; font-weight: 600; margin: 0 0 18px; }
+
+      /* ---------- Niveles ---------- */
+      .levels { display: grid; gap: 18px; margin-top: 22px; }
+      @media (min-width: 700px) { .levels { grid-template-columns: 1fr 1fr; } }
+      .level {
+        background: var(--card); border: 1px solid var(--line); border-radius: 20px;
+        padding: 24px 24px 22px; box-shadow: var(--shadow);
+        display: flex; flex-direction: column;
+      }
+      .level .lvl-name {
+        font-size: 13px; font-weight: 600; letter-spacing: 0.2em;
+        text-transform: uppercase; color: var(--gold-deep); margin: 0 0 2px;
+      }
+      .level h3 { font-size: 28px; margin: 0 0 6px; font-weight: 600; line-height: 1.2; }
+      .level .price {
+        font-family: "Cormorant Garamond", Georgia, serif;
+        font-size: 34px; font-weight: 700; color: var(--purple); margin: 2px 0 10px;
+      }
+      @media (prefers-color-scheme: dark) { .level .price { color: var(--gold); } }
+      .level .price small { font-size: 17px; font-weight: 500; color: var(--ink-soft); }
+      .level ul { margin: 0 0 20px; padding-left: 20px; color: var(--ink-soft); flex: 1; }
+      .level ul li { margin-bottom: 5px; }
+      .level.featured {
+        background: var(--purple); border-color: var(--purple); color: #f4ead2;
+      }
+      .level.featured h3 { color: #f7ecd2; }
+      .level.featured .price { color: var(--gold); }
+      .level.featured .price small, .level.featured ul { color: #e0d0f2; }
+      .level.featured .lvl-name { color: var(--gold); }
+      @media (prefers-color-scheme: dark) {
+        .level.featured { background: var(--bg-soft); border-color: var(--gold); }
+      }
+
+      /* ---------- Vitalicia ---------- */
+      .vitalicia {
+        margin-top: 48px; border-radius: 24px; overflow: hidden;
+        background: var(--purple-deep); color: #f4ead2; box-shadow: var(--shadow);
+        border: 1px solid var(--gold);
+      }
+      .vitalicia-in { padding: 34px 26px 32px; text-align: center; }
+      .vitalicia .sec-kicker { color: var(--gold); }
+      .vitalicia h2 {
+        font-size: clamp(32px, 6vw, 46px); margin: 0 0 10px; font-weight: 700;
+        color: #f7ecd2; line-height: 1.12;
+      }
+      .vitalicia p { max-width: 620px; margin: 0 auto 12px; color: #e6d9bd; }
+      .vitalicia .vprice {
+        font-family: "Cormorant Garamond", Georgia, serif;
+        font-size: clamp(30px, 5.4vw, 40px); font-weight: 700; color: var(--gold);
+        margin: 14px 0 4px;
+      }
+      .vitalicia .vprice small { font-size: 19px; color: #e6d9bd; font-weight: 500; }
+      .vitalicia .cta-row { display: flex; justify-content: center; margin-top: 20px; }
+
+      /* ---------- Más / contacto ---------- */
+      .contact-list { display: grid; gap: 14px; margin-top: 22px; }
+      @media (min-width: 700px) { .contact-list { grid-template-columns: 1fr 1fr; } }
+      .contact {
+        display: flex; align-items: center; gap: 16px;
+        background: var(--card); border: 1px solid var(--line); border-radius: 18px;
+        padding: 18px 20px; text-decoration: none; box-shadow: var(--shadow);
+        min-height: 76px;
+      }
+      .contact .ic {
+        flex: none; width: 46px; height: 46px; border-radius: 50%;
+        background: var(--bg-soft); border: 1px solid var(--gold);
+        display: flex; align-items: center; justify-content: center;
+        color: var(--gold-deep);
+      }
+      .contact .ic svg { width: 23px; height: 23px; }
+      .contact b { display: block; font-size: 17.5px; }
+      .contact span { color: var(--ink-soft); font-size: 15px; }
+      .mission {
+        text-align: center; font-family: "Cormorant Garamond", Georgia, serif;
+        font-style: italic; font-size: clamp(21px, 4.6vw, 27px); line-height: 1.45;
+        max-width: 700px; margin: 44px auto 0; color: var(--ink);
+      }
+      .mission cite { display: block; font-size: 17px; margin-top: 12px; color: var(--gold-deep); font-style: normal; }
+      .brand-band { margin-top: 34px; border-radius: 20px; overflow: hidden; box-shadow: var(--shadow); }
+      footer.site {
+        text-align: center; color: var(--ink-soft); font-size: 14.5px;
+        padding: 26px 16px 8px;
+      }
+      footer.site .f-name {
+        font-family: "Cormorant Garamond", Georgia, serif; font-size: 21px;
+        letter-spacing: 0.12em; color: var(--purple); font-weight: 700;
+      }
+      @media (prefers-color-scheme: dark) { footer.site .f-name { color: var(--gold); } }
+
+      /* ---------- Menú inferior fijo ---------- */
+      .tabbar {
+        position: fixed; left: 0; right: 0; bottom: 0; z-index: 50;
+        background: var(--nav-bg); backdrop-filter: blur(10px);
+        border-top: 1px solid var(--line);
+        padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+      }
+      .tabbar-in {
+        max-width: 640px; margin: 0 auto;
+        display: grid; grid-template-columns: repeat(5, 1fr);
+      }
+      .tab {
+        display: flex; flex-direction: column; align-items: center; gap: 2px;
+        padding: 9px 2px 7px; text-decoration: none;
+        font-size: 12.5px; font-weight: 500; color: var(--ink-soft);
+        min-height: 58px; justify-content: center;
+      }
+      .tab svg { width: 24px; height: 24px; }
+      .tab.active { color: var(--gold-deep); font-weight: 600; }
+      .tab.active .tab-ic {
+        background: var(--bg-soft); border-radius: 12px; padding: 3px 12px;
+      }
+      .tab-ic { display: flex; padding: 3px 12px; }
+    </style>
+  </head>
+  <body>
+
+    <header class="topbar">
+      <div class="topbar-in">
+        <img class="mark" src="assets/logo-corazon.jpg" alt="Corazón galaxia con heptagrama, logo de Amorología" />
+        <div>
+          <div class="name">AMOROLOGÍA<sup style="font-size:12px;">®</sup></div>
+          <div class="tag">La ciencia de la conciencia del amor</div>
+        </div>
+        <a class="enter" href="https://legion.amorologia.com.mx" target="_blank" rel="noopener">Entrar</a>
+      </div>
+    </header>
+
+    <main>
+      <!-- ============ INICIO ============ -->
+      <section id="inicio" class="hero wrap">
+        <figure>
+          <img src="assets/hero-templo.jpg" alt="Angie DeVine junto al templo de Amorología, con el camino de luz en espiral hacia el corazón dorado" />
+        </figure>
+        <h1>EL AMOR NO ES UNA EMOCIÓN,<br />ES EVOLUCIÓN</h1>
+        <p class="frase">«Una cicatriz es una directriz.»<br />— <strong>Angie DeVine</strong>, tu Amoróloga®</p>
+        <hr class="rule" />
+        <div class="cta-row">
+          <a class="btn btn-solid" href="#poemas">Ver poemas</a>
+          <a class="btn btn-line" href="#escuela">Conocer la escuela</a>
+        </div>
+      </section>
+
+      <!-- ============ CONOCE A TU GUÍA ============ -->
+      <section id="guia" class="wrap">
+        <div class="sec-head">
+          <p class="sec-kicker">Conoce a tu guía</p>
+          <h2>Angie DeVine, tu Amoróloga®</h2>
+        </div>
+
+        <article class="guide-card">
+          <figure>
+            <img src="assets/guia-estudio.jpg" alt="Angie DeVine en su estudio, junto a un micrófono y su cuadro del corazón de colores" />
+          </figure>
+          <div class="guide-body">
+            <h3>Angie DeVine</h3>
+            <p class="role">Amoróloga® · Fundadora de Amorología</p>
+            <p class="mission-q">«Disipo la confusión mental, transformo el dolor emocional y te guío hacia la expresión más auténtica, libre y poderosa de quien viniste a ser.»</p>
+            <p>Su método es el <strong>espiral de Luz</strong>: nos conectamos con el cielo a través de un espiral de Luz, respirando hacia la supra conciencia para conectarnos directo con el amor.</p>
+            <p>Trabaja las <strong>7 áreas de la vida</strong> con el Heptagrama, para que tengas poder en cada una de ellas y crees tu blindaje emocional.</p>
+            <p>Su primera generación como <strong>Master en Amorología fue en 2006</strong>: desde entonces acompaña a mujeres a volver a sí mismas.</p>
+          </div>
+        </article>
+
+        <div class="guide-media">
+          <article class="guide-video">
+            <video controls preload="none" playsinline poster="assets/video-bienvenida-poster.jpg" aria-label="Video de presentación y bienvenida de Angie DeVine">
+              <source src="assets/video-bienvenida.mp4" type="video/mp4" />
+            </video>
+            <div class="v-title">
+              <h4>Angie te da la bienvenida</h4>
+              <span>Su video de presentación · el mismo que recibe a sus alumnas en Meditaciones</span>
+            </div>
+          </article>
+          <div class="traj">
+            <figure>
+              <img src="assets/primera-generacion-2006.jpg" alt="Primera generación de Amorología en 2006, alumnas con sus certificados junto a Angie DeVine" />
+              <figcaption><b>Desde 2006.</b> Su primera generación como Master en Amorología, con sus alumnas y sus certificados.</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/grupo-alumnas.jpg" alt="Angie DeVine celebrando con un grupo de sus alumnas y alumnos de Amorología" />
+              <figcaption><b>Su comunidad.</b> Angie celebrando con sus alumnas y alumnos.</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="guide-strip">
+          <figure><img src="assets/angie-blanco.jpg" alt="Angie DeVine de cuerpo completo con un vestido blanco" loading="lazy" /></figure>
+          <figure><img src="assets/angie-sombrero.jpg" alt="Retrato de Angie DeVine con sombrero negro elegante" loading="lazy" /></figure>
+          <figure><img src="assets/angie-pantera.jpg" alt="Angie DeVine junto a una pantera negra, sobre fondo rojo" loading="lazy" /></figure>
+        </div>
+      </section>
+
+      <!-- ============ TU CAMINO ============ -->
+      <section id="camino" class="wrap">
+        <div class="sec-head">
+          <p class="sec-kicker">Tu camino en Amorología</p>
+          <h2>Tres pasos claros para volver a ti</h2>
+        </div>
+
+        <div class="steps">
+          <article class="step">
+            <span class="pill">PASO 1</span>
+            <h3>Comunidad Amorología</h3>
+            <p>Poemas, reflexiones y textos abiertos para leer con calma y conversar. Cada día, un poema nuevo de Angie para acompañarte en tu camino de vuelta a ti.</p>
+            <a class="btn btn-solid btn-block" href="#poemas">Ver poemas</a>
+          </article>
+
+          <article class="step">
+            <span class="pill">PASO 2</span>
+            <h3>Bienvenida y Meditaciones</h3>
+            <p>Entra con tu correo y tu contraseña a tu espacio, mira tu video de bienvenida y comienza con las meditaciones: <strong>74 lecciones</strong> para respirar en espiral hacia tu supra conciencia.</p>
+            <a class="btn btn-solid btn-block" href="https://legion.amorologia.com.mx" target="_blank" rel="noopener">Entrar a mi escuela</a>
+          </article>
+
+          <article class="step">
+            <span class="pill">PASO 3</span>
+            <h3>La Escuela · tus niveles</h3>
+            <p>Cuatro niveles para avanzar a tu ritmo: desde meditar cada día hasta la Certificación completa con los 37 diplomados de Amorología.</p>
+            <a class="btn btn-line btn-block" href="#escuela">Explorar los niveles</a>
+          </article>
+        </div>
+      </section>
+
+      <!-- ============ POEMAS ============ -->
+      <section id="poemas" class="wrap">
+        <div class="sec-head">
+          <p class="sec-kicker">Lectura abierta · sin cuenta</p>
+          <h2>Prueba cómo se siente volver a ti</h2>
+          <p class="sec-sub">Un poema completo de muestra, tal como Angie lo comparte cada día con su comunidad. Léelo despacio, respirando.</p>
+        </div>
+
+        <article class="poem-card">
+          <figure>
+            <img src="assets/poema-posada.jpg" alt="Angie DeVine meditando con una vela encendida entre las manos, frente a un corazón de colores" />
+          </figure>
+          <div class="poem-body">
+            <h3>Pide posada en tu corazón</h3>
+            <p class="byline">Poema de Angie DeVine</p>
+            <div class="poem-text">
+              <p>Esta noche no solo pidas posada afuera, pídela a tu propio corazón, ahí donde tu luz y tu amor te esperan.</p>
+              <p>Respira despacio, en espiral, desde tu coronilla hacia el cielo infinito, y al exhalar por tus pies, suelta aquello que ya ha cumplido su requisito.</p>
+              <p>Cada respiro es una puerta que se abre con serenidad. Cada latido es una invitación a recuperar tu libertad.</p>
+              <p>Deja en la entrada el cansancio, las culpas y el qué dirán. No necesitas ser perfecta para merecer amor y aprender a volar.</p>
+              <p>Tu niña interior te escucha, tu mujer sabia te guía, y juntas encienden la vela que iluminará tu 2027 de osadía y alegría.</p>
+              <p>Recuerda que cada dolor, cada herida y cada pena no solo te deja una cicatriz, sino que se transforma en directriz cuando descubres el aprendizaje que encierra.</p>
+              <p>Tu pesado pasado no es una condena que cargar. Es la señal luminosa que te enseña por dónde volverlo a intentar.</p>
+              <p>Esta Navidad no te dejes fuera. Entra, descansa, vuelve a ti. La posada más hermosa siempre ha estado ahí.</p>
+              <p>Tu amor es sólido, es eterno, sabio y verdadero. No necesitas mendigarlo ni buscarlo en corazón ajeno.</p>
+              <p>Enciende la luz de tu conciencia. Reconoce tu propia divinidad. Haz de tu corazón un santuario y de tu existencia una celebración de libertad.</p>
+              <p>Que esta noche nazca en ti la certeza de tu inmensidad, porque cuando te conviertes en tu propio hogar, todos los días de tu vida son Navidad.</p>
+            </div>
+            <p class="poem-close">Si te gustó, compártela y sígueme. — Angie DeVine, Amoróloga®</p>
+            <div style="margin-top:22px;">
+              <a class="btn btn-line" href="https://www.facebook.com/100022082032589" target="_blank" rel="noopener">Ver más poemas en Facebook</a>
+            </div>
+          </div>
+        </article>
+
+        <div class="video-head">
+          <h3>Los poemas en video</h3>
+          <p>Míralos aquí mismo, con la voz de Angie y su foto en movimiento. Toca el botón de reproducir de cada uno.</p>
+        </div>
+
+        <div class="video-grid">
+          <article class="video-card">
+            <video controls preload="none" playsinline poster="assets/video-pide-posada-poster.jpg" aria-label="Video del poema Pide posada en tu corazón">
+              <source src="assets/video-pide-posada.mp4" type="video/mp4" />
+            </video>
+            <div class="v-title">
+              <h4>Pide posada en tu corazón</h4>
+              <span>Poema en video · Angie DeVine</span>
+            </div>
+          </article>
+
+          <article class="video-card">
+            <video controls preload="none" playsinline poster="assets/video-descanso-poster.jpg" aria-label="Video del poema Esta Navidad, regálate a ti un descanso">
+              <source src="assets/video-descanso.mp4" type="video/mp4" />
+            </video>
+            <div class="v-title">
+              <h4>Esta Navidad, regálate a ti un descanso</h4>
+              <span>Poema en video · Angie DeVine</span>
+            </div>
+          </article>
+
+          <article class="video-card">
+            <video controls preload="none" playsinline poster="assets/video-no-espero-poster.jpg" aria-label="Video del poema No espero a enero">
+              <source src="assets/video-no-espero.mp4" type="video/mp4" />
+            </video>
+            <div class="v-title">
+              <h4>No espero a enero</h4>
+              <span>Poema en video · Angie DeVine</span>
+            </div>
+          </article>
+
+          <article class="video-card">
+            <video controls preload="none" playsinline poster="assets/video-mi-semana-poster.jpg" aria-label="Video del poema Mi semana empieza en mí">
+              <source src="assets/video-mi-semana.mp4" type="video/mp4" />
+            </video>
+            <div class="v-title">
+              <h4>Mi semana empieza en mí</h4>
+              <span>Poema en video · Angie DeVine</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="cta-band">
+          <h3>¿Te gustó la probada? Dentro hay mucho más</h3>
+          <p>Las meditaciones, los diplomados y la Certificación te esperan en la escuela. Elige tu nivel y comienza hoy.</p>
+          <div class="row">
+            <a class="btn btn-gold" href="#escuela">Ver los niveles</a>
+            <a class="btn btn-line" href="https://wa.me/525520723234?text=Hola%2C%20vi%20los%20poemas%20en%20Casa%20Amorolog%C3%ADa%20y%20quiero%20informaci%C3%B3n%20de%20la%20escuela" target="_blank" rel="noopener">Preguntar por WhatsApp</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ TESTIMONIOS ============ -->
+      <section id="testimonios" class="wrap">
+        <div class="sec-head">
+          <p class="sec-kicker">Ellas ya están dentro</p>
+          <h2>Lo que dicen mis alumnas</h2>
+          <p class="sec-sub">Testimonios cortos, en su propia voz y sin guion. Toca reproducir y escúchalas.</p>
+        </div>
+
+        <div class="video-grid">
+          <article class="video-card">
+            <video controls preload="none" playsinline poster="assets/testimonio-alejandra-robles-poster.jpg" aria-label="Testimonio en video de Alejandra Robles, alumna de Amorología">
+              <source src="assets/testimonio-alejandra-robles.mp4" type="video/mp4" />
+            </video>
+            <div class="v-title">
+              <h4>Alejandra Robles</h4>
+              <span>Testimonio · 0:42</span>
+            </div>
+          </article>
+
+          <article class="video-card">
+            <video controls preload="none" playsinline poster="assets/testimonio-liliana-sancha-poster.jpg" aria-label="Testimonio en video de Liliana de la Sancha, alumna de Amorología">
+              <source src="assets/testimonio-liliana-sancha.mp4" type="video/mp4" />
+            </video>
+            <div class="v-title">
+              <h4>Liliana de la Sancha</h4>
+              <span>Testimonio · 0:47</span>
+            </div>
+          </article>
+
+          <article class="video-card">
+            <video controls preload="none" playsinline poster="assets/testimonio-mara-pena-poster.jpg" aria-label="Testimonio en video de Mara Alejandra Peña, alumna de Amorología">
+              <source src="assets/testimonio-mara-pena.mp4" type="video/mp4" />
+            </video>
+            <div class="v-title">
+              <h4>Mara Alejandra Peña</h4>
+              <span>Testimonio · 0:52</span>
+            </div>
+          </article>
+
+          <article class="video-card">
+            <video controls preload="none" playsinline poster="assets/testimonio-ofelia-castillo-poster.jpg" aria-label="Testimonio en video de Ofelia Castillo, alumna de Amorología">
+              <source src="assets/testimonio-ofelia-castillo.mp4" type="video/mp4" />
+            </video>
+            <div class="v-title">
+              <h4>Ofelia Castillo</h4>
+              <span>Testimonio · 1:02</span>
+            </div>
+          </article>
+
+          <article class="video-card">
+            <video controls preload="none" playsinline poster="assets/testimonio-gabriela-garcia-poster.jpg" aria-label="Testimonio en video de Gabriela García, alumna de Amorología">
+              <source src="assets/testimonio-gabriela-garcia.mp4" type="video/mp4" />
+            </video>
+            <div class="v-title">
+              <h4>Gabriela García</h4>
+              <span>Testimonio · 1:09</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ============ MEDITACIONES ============ -->
+      <section id="meditaciones" class="wrap">
+        <div class="sec-head">
+          <p class="sec-kicker">Paso 2 · Tu espacio</p>
+          <h2>Bienvenida y Meditaciones</h2>
+        </div>
+
+        <div class="med-grid">
+          <div class="med-main">
+            <h3>Tu casa interior, abierta cada día</h3>
+            <p>Al entrar a tu escuela te recibe el video <strong>«Bienvenida a Amorología»</strong> y encuentras el curso de Meditaciones completo:</p>
+            <p class="big">74 lecciones · más de 50 meditaciones guiadas</p>
+            <p>Medita a tu hora, las veces que lo necesites. Respirar en espiral es conectarte directo con el amor.</p>
+            <a class="btn btn-gold" href="https://legion.amorologia.com.mx" target="_blank" rel="noopener">Entrar a mi escuela</a>
+          </div>
+          <div class="med-list">
+            <h3>Algunas meditaciones que te esperan</h3>
+            <ul>
+              <li>La sombra</li>
+              <li>El Guardián de la Soberanía</li>
+              <li>Los 4 Guardianes del Umbral</li>
+              <li>El Umbral</li>
+              <li>Iluminando mi sombra</li>
+              <li>Recordar lo que ya soy</li>
+              <li>La paz es tu estado natural</li>
+              <li>Reconéctate con tu fuente de Amor</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="sample">
+          <figure>
+            <img src="assets/poema-posada.jpg" alt="Angie DeVine meditando con una vela encendida entre las manos, frente a un corazón de colores" loading="lazy" />
+          </figure>
+          <div class="sample-body">
+            <p class="sec-kicker">Probada gratuita</p>
+            <h3>«Para qué sirve llorar»</h3>
+            <p>Escucha una probada de mis meditaciones: una meditación completa del curso, con mi voz, para que sientas cómo se medita en Amorología. Cierra los ojos y respira en espiral.</p>
+            <audio controls preload="none" src="assets/meditacion-para-que-sirve-llorar.m4a" aria-label="Meditación de muestra gratuita: Para qué sirve llorar, con la voz de Angie DeVine"></audio>
+            <p class="sample-dur">Meditación guiada · 3:31 · del curso Meditaciones</p>
+            <a class="btn btn-solid" href="https://wa.me/525520723234?text=Hola%2C%20quiero%20informaci%C3%B3n%20del%20nivel%20Meditadores%20de%20Amorolog%C3%ADa" target="_blank" rel="noopener">Quiero meditar cada día</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ ESCUELA / NIVELES ============ -->
+      <section id="escuela" class="wrap">
+        <div class="sec-head">
+          <p class="sec-kicker">Paso 3 · La Escuela</p>
+          <h2>Elige tu nivel y comienza</h2>
+          <p class="sec-sub">Cada nivel incluye todo lo del anterior. Puedes subir de nivel cuando lo sientas: tu camino, a tu ritmo.</p>
+        </div>
+
+        <div class="levels">
+          <article class="level">
+            <span class="lvl-tag">Para empezar</span>
+            <p class="lvl-name">Nivel Meditadores</p>
+            <h3>Solo Meditaciones</h3>
+            <p class="price">$150 <small>MXN / mes</small></p>
+            <ul>
+              <li>El curso completo de Meditaciones</li>
+              <li>74 lecciones, más de 50 meditaciones guiadas</li>
+              <li>Video de bienvenida a Amorología</li>
+            </ul>
+            <a class="btn btn-line btn-block" href="https://wa.me/525520723234?text=Hola%2C%20quiero%20informaci%C3%B3n%20del%20nivel%20Meditadores%20de%20Amorolog%C3%ADa" target="_blank" rel="noopener">Quiero este nivel</a>
+          </article>
+
+          <article class="level">
+            <p class="lvl-name">Nivel Trascendente</p>
+            <h3>Efecto AMariposa + Meditaciones</h3>
+            <p class="price">$750 <small>MXN / mes</small></p>
+            <ul>
+              <li>Todo lo del nivel Meditadores</li>
+              <li>Diplomado Efecto AMariposa, con sus 28 clases</li>
+              <li>El vuelo completo de la mariposa, paso a paso</li>
+            </ul>
+            <a class="btn btn-line btn-block" href="https://wa.me/525520723234?text=Hola%2C%20quiero%20informaci%C3%B3n%20del%20nivel%20Trascendente%20de%20Amorolog%C3%ADa" target="_blank" rel="noopener">Quiero este nivel</a>
+          </article>
+
+          <article class="level">
+            <p class="lvl-name">Nivel Visionario Inspirado</p>
+            <h3>Colapso + AMariposa + Meditaciones</h3>
+            <p class="price">$1,500 <small>MXN / mes</small></p>
+            <ul>
+              <li>Todo lo del nivel Trascendente</li>
+              <li>El trabajo de Colapso, para soltar lo que pesa</li>
+              <li>Efecto AMariposa y Meditaciones incluidos</li>
+            </ul>
+            <a class="btn btn-line btn-block" href="https://wa.me/525520723234?text=Hola%2C%20quiero%20informaci%C3%B3n%20del%20nivel%20Visionario%20Inspirado%20de%20Amorolog%C3%ADa" target="_blank" rel="noopener">Quiero este nivel</a>
+          </article>
+
+          <article class="level featured">
+            <span class="lvl-tag">El más completo</span>
+            <p class="lvl-name">Todo · con Certificación</p>
+            <h3>Todo Amorología</h3>
+            <p class="price">$2,000 <small>MXN / mes</small></p>
+            <ul>
+              <li>Los 37 diplomados y todo el contenido de la escuela</li>
+              <li>Colapso, Efecto AMariposa y Meditaciones</li>
+              <li>Certificación en Amorología</li>
+            </ul>
+            <a class="btn btn-gold btn-block" href="https://wa.me/525520723234?text=Hola%2C%20quiero%20informaci%C3%B3n%20del%20nivel%20Todo%20con%20Certificaci%C3%B3n%20de%20Amorolog%C3%ADa" target="_blank" rel="noopener">Quiero este nivel</a>
+          </article>
+        </div>
+
+        <!-- ============ VITALICIA ============ -->
+        <div class="vitalicia">
+          <div class="vitalicia-in">
+            <p class="sec-kicker">Membresía fundadora</p>
+            <h2>Amorología Vitalicia 2027</h2>
+            <p>Acceso de por vida a toda la escuela, para siempre tuyo. Esto es todo lo que incluye:</p>
+            <ul class="v-list">
+              <li>Acceso de por vida a la plataforma</li>
+              <li>Más de 50 meditaciones</li>
+              <li>Los 37 diplomados de Amorología</li>
+              <li>Todos los colapsos presenciales, incluyendo los de 2027</li>
+              <li>Efecto AMariposa</li>
+              <li>3 terapias telefónicas de una hora al mes durante 2027</li>
+              <li>Sus libros y materiales</li>
+              <li>Certificado de fundadora de por vida, al completar el pago</li>
+              <li>Puedes invitar a un ser querido con 50% de descuento</li>
+            </ul>
+            <p class="vprice">$24,000 MXN <small>en un pago · o 12 meses de $2,000 sin intereses</small></p>
+            <p><strong>2027 es el último año</strong> de la Certificación y de los cursos presenciales. Si sientes el llamado, este es el momento de entrar.</p>
+            <div class="cta-row">
+              <a class="btn btn-gold" href="https://wa.me/525520723234?text=Hola%2C%20quiero%20informaci%C3%B3n%20de%20Amorolog%C3%ADa%20Vitalicia%202027" target="_blank" rel="noopener">Quiero mi Vitalicia por WhatsApp</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- ============ PREGUNTAS FRECUENTES ============ -->
+        <div class="faq">
+          <h3>Preguntas frecuentes</h3>
+          <details>
+            <summary>¿Cómo entro después de pagar?</summary>
+            <p>Entras a <a href="https://legion.amorologia.com.mx" target="_blank" rel="noopener">legion.amorologia.com.mx</a> con tu correo: ahí están tus cursos, listos para verlos cuando quieras.</p>
+          </details>
+          <details>
+            <summary>¿Cómo puedo pagar?</summary>
+            <p>Con tarjeta en la plataforma, o a su tarjeta SPIN by OXXO, o pagando directo en el OXXO. Escríbele por WhatsApp y te pasa los datos de la forma que prefieras.</p>
+          </details>
+          <details>
+            <summary>¿Puedo cambiar de nivel?</summary>
+            <p>Sí. Escríbele por WhatsApp y lo ajustan juntas, a tu ritmo.</p>
+          </details>
+          <details>
+            <summary>¿Y si no sé usar la plataforma?</summary>
+            <p>No te preocupes: ella y su equipo te acompañan paso a paso hasta que entres sin problema.</p>
+          </details>
+          <details>
+            <summary>¿Las meditaciones están incluidas?</summary>
+            <p>Sí: los niveles Trascendente, Visionario Inspirado y Todo incluyen las meditaciones. El nivel Meditadores es solo meditaciones.</p>
+          </details>
+        </div>
+      </section>
+
+      <!-- ============ MÁS ============ -->
+      <section id="mas" class="wrap">
+        <div class="sec-head">
+          <p class="sec-kicker">Más de Amorología</p>
+          <h2>Estamos cerca de ti</h2>
+        </div>
+
+        <div class="contact-list">
+          <a class="contact" href="https://wa.me/525520723234" target="_blank" rel="noopener">
+            <span class="ic" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            </span>
+            <span><b>WhatsApp</b><span>55 2072 3234 · escríbenos y te acompañamos</span></span>
+          </a>
+          <a class="contact" href="https://www.facebook.com/100022082032589" target="_blank" rel="noopener">
+            <span class="ic" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </span>
+            <span><b>Facebook</b><span>Amoróloga Angie DeVine · un poema cada día</span></span>
+          </a>
+          <a class="contact" href="https://legion.amorologia.com.mx" target="_blank" rel="noopener">
+            <span class="ic" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-3.5"/><path d="M22 10v6"/></svg>
+            </span>
+            <span><b>Mi escuela en línea</b><span>legion.amorologia.com.mx · entra con tu correo</span></span>
+          </a>
+          <a class="contact" href="https://amorologia.com.mx" target="_blank" rel="noopener">
+            <span class="ic" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </span>
+            <span><b>Sitio oficial</b><span>amorologia.com.mx</span></span>
+          </a>
+        </div>
+
+        <blockquote class="mission">
+          «Disipo la confusión mental, transformo el dolor emocional y te guío hacia la expresión más auténtica, libre y poderosa de quien viniste a ser.»
+          <cite>— Angie DeVine, Amoróloga®</cite>
+        </blockquote>
+
+        <div class="brand-band">
+          <img src="assets/logo-banner.jpg" alt="Logo de Amorología: corazón galaxia dorado rodeado por los símbolos del heptagrama, sobre el cielo estrellado" />
+        </div>
+      </section>
+
+      <footer class="site">
+        <div class="f-name">AMOROLOGÍA®</div>
+        <p>La ciencia de la conciencia del amor · Escuela de Angie DeVine, Amoróloga®</p>
+      </footer>
+    </main>
+
+    <!-- ============ MENÚ INFERIOR ============ -->
+    <nav class="tabbar" aria-label="Navegación principal">
+      <div class="tabbar-in">
+        <a class="tab active" href="#inicio" data-spy="inicio">
+          <span class="tab-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5L12 3l9 6.5V20a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 20z"/><path d="M9 21v-8h6v8"/></svg></span>
+          Inicio
+        </a>
+        <a class="tab" href="#poemas" data-spy="poemas">
+          <span class="tab-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4a1 1 0 0 0-1-1H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></span>
+          Poemas
+        </a>
+        <a class="tab" href="#meditaciones" data-spy="meditaciones">
+          <span class="tab-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c-4 0-7-2.5-8-6 2.5 0 5 1 6.5 3C11 16 11.5 13 12 10c.5 3 1 6 1.5 8C15 16 17.5 15 20 15c-1 3.5-4 6-8 6z"/><path d="M12 10c-.8-2-.8-4.5 0-7 .8 2.5.8 5 0 7z"/></svg></span>
+          Meditaciones
+        </a>
+        <a class="tab" href="#escuela" data-spy="escuela">
+          <span class="tab-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-3.5"/><path d="M22 10v6"/></svg></span>
+          Escuela
+        </a>
+        <a class="tab" href="#mas" data-spy="mas">
+          <span class="tab-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></span>
+          Más
+        </a>
+      </div>
+    </nav>
+
+    <script>
+      (function () {
+        var tabs = Array.prototype.slice.call(document.querySelectorAll(".tab[data-spy]"));
+        var map = {};
+        tabs.forEach(function (t) { map[t.getAttribute("data-spy")] = t; });
+        function setActive(id) {
+          tabs.forEach(function (t) { t.classList.toggle("active", t.getAttribute("data-spy") === id); });
+        }
+        tabs.forEach(function (t) {
+          t.addEventListener("click", function () { setActive(t.getAttribute("data-spy")); });
+        });
+        if ("IntersectionObserver" in window) {
+          var seen = {};
+          var obs = new IntersectionObserver(function (entries) {
+            entries.forEach(function (e) {
+              seen[e.target.id] = e.isIntersecting ? e.intersectionRatio : 0;
+            });
+            var best = null, bestRatio = 0;
+            Object.keys(seen).forEach(function (id) {
+              if (seen[id] > bestRatio) { bestRatio = seen[id]; best = id; }
+            });
+            if (best && map[best]) setActive(best);
+          }, { rootMargin: "-30% 0px -55% 0px", threshold: [0, 0.25, 0.5, 1] });
+          ["inicio", "poemas", "meditaciones", "escuela", "mas"].forEach(function (id) {
+            var el = document.getElementById(id);
+            if (el) obs.observe(el);
+          });
+        }
+      })();
+    </script>
+  </body>
+</html>
